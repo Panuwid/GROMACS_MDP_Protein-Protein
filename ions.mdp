@@ -1,0 +1,19 @@
+; Run Control
+integrator = steep
+emtol = 1000.0
+emstep = 0.01
+nsteps = 5000
+
+; Neighbour Searching
+cutoff-scheme = Verlet
+nstlist = 10
+pbc = xyz
+
+; CHARMM36m Non-Bonded
+coulombtype = PME
+rcoulomb = 1.2
+vdwtype = cutoff
+vdw-modifier = force-switch
+rvdw-switch = 1.0
+rvdw = 1.2
+DispCorr = no
